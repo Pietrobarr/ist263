@@ -4,29 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Fragrance Guide</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-    <h1>My Fragrance Guide</h1>
+    <div class="top">
+        <p class="site-name">Pietro's Fragrance Guide</p>
+        <nav aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="occasions.html">Occasions</a>
+            <a href="favorites.html">Favorites and Tips</a>
+        </nav>
+    </div>
 </header>
 
-<nav>
-    <a href="index.html">Home</a> |
-    <a href="occasions.html">Fragrances for Every Occasion</a> |
-    <a href="favorites.html">My Favorites and Fragrance Tips</a>
-</nav>
-
 <main>
-    <img src="images/home.jpg" alt="YSL Y Eau de Parfum cologne bottle" width="300">
-    <p>YSL Y Eau de Parfum. Photo by Pietro Barricelli.</p>
-    <section>
-    <h2>Welcome to My Fragrance Guide</h2>
-    <p>Choosing a fragrance is hard because there are many different scents and brands. Some fragrances smell fresh, but some smell sweet, dark, or woody. The right fragrance can help you feel more confident and match your personality. This website will help you understand fragrances and find the best scent for different situations.</p>
-    </section>
+    <div class="feature">
+        <div class="details">
+            <h1>My Fragrance Guide</h1>
+            <p>Choosing a fragrance is hard because there are many different scents and brands. Some fragrances smell fresh, but some smell sweet, dark, or woody. The right fragrance can help you feel more confident and match your personality. This website will help you understand fragrances and find the best scent for different situations.</p>
+            <p><a class="button" href="occasions.html">Find a fragrance for your occasion</a></p>
+            <p><a href="favorites.html">See my favorite brands and fragrance tips</a></p>
+        </div>
+        <figure>
+            <img src="images/home.jpg" alt="YSL Y Eau de Parfum cologne bottle" width="274" height="442">
+            <figcaption>YSL Y Eau de Parfum. Photo by Pietro Barricelli.</figcaption>
+        </figure>
+    </div>
 </main>
 
 <footer>
-    <p>Created by Pietro Barricelli.</p>
+    <div class="bottom">
+        <nav aria-label="Footer navigation">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="occasions.html">Occasions</a>
+            <a href="favorites.html">Favorites and Tips</a>
+        </nav>
+        <p>Created by Pietro Barricelli.</p>
+    </div>
 </footer>
 
 </body>

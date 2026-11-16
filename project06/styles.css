@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    background-color: #f6f4ee;
+    color: #222a26;
+    font-family: "Source Sans 3", Arial, sans-serif;
+    line-height: 1.5;
+}
+
+header, footer {
+    background-color: #233c35;
+    color: white;
+}
+
+.top, .bottom, main {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 20px 24px;
+}
+
+.top, nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 20px;
+}
+
+.top {
+    justify-content: space-between;
+}
+
+.site-name {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+a {
+    color: #285345;
+    text-underline-offset: 3px;
+}
+
+nav a {
+    color: white;
+}
+
+nav a[aria-current="page"] {
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin: 12px 0 8px;
+}
+
+.intro {
+    margin: 0 0 24px;
+    max-width: 650px;
+}
+
+.fragrance {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    background-color: white;
+    border: 1px solid #c9cec8;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+figure {
+    width: 180px;
+    max-width: 100%;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background-color: #f2f0ea;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: #4a554e;
+    margin-top: 6px;
+}
+
+.details {
+    flex: 1;
+    min-width: 0;
+}
+
+h2 {
+    margin: 0 0 4px;
+    font-size: 1.45rem;
+    color: #233c35;
+}
+
+h3 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.details p {
+    margin: 8px 0;
+}
+
+.details ul {
+    padding-left: 22px;
+    margin: 12px 0 0;
+}
+
+.details li {
+    margin-bottom: 4px;
+}
+
+.tip {
+    padding-left: 12px;
+    border-left: 3px solid #507263;
+}
+
+.bottom p {
+    margin-bottom: 0;
+}
+
+@media only screen and (max-width: 650px) {
+    .top, .bottom, main {
+        padding: 16px;
+    }
+
+    .fragrance {
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px;
+    }
+}

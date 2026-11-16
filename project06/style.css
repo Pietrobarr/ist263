@@ -2,7 +2,7 @@ body {
     margin: 0;
     background-color: #f6f4ee;
     color: #222a26;
-    font-family: "Source Sans 3", Arial, sans-serif;
+    font-family: Arial, sans-serif;
     line-height: 1.5;
 }
 
@@ -20,102 +20,98 @@ header, footer {
 .top, nav {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    gap: 10px 20px;
 }
 
 .top {
     justify-content: space-between;
-    padding-top: 18px;
-    padding-bottom: 18px;
 }
 
 .site-name {
-    margin: 0;
-    font-size: 1.2rem;
+    margin: 0 20px 8px 0;
+    font-size: 1.2em;
     font-weight: bold;
 }
 
 a {
     color: #285345;
-    text-underline-offset: 3px;
 }
 
 nav a {
+    margin: 4px 20px 4px 0;
     color: white;
 }
 
-nav a[aria-current="page"] {
+nav .current {
     font-weight: bold;
+    border-bottom: 2px solid #d7b878;
 }
 
-a:hover {
-    text-decoration-thickness: 2px;
+nav a:hover {
+    color: #f4dba6;
 }
 
-a:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 3px;
+main {
+    padding: 32px 24px;
 }
 
 h1 {
-    font-family: "DM Serif Text", Georgia, serif;
-    font-size: 2.6rem;
+    margin: 0 0 16px;
+    font-family: Georgia, serif;
+    font-size: 2.6em;
     font-weight: normal;
     line-height: 1.2;
-    margin: 0 0 16px;
-}
-
-.intro {
-    margin: 0 0 28px;
-    max-width: 650px;
-}
-
-.fragrance {
-    display: flex;
-    align-items: flex-start;
-    gap: 24px;
-    background-color: white;
-    border: 1px solid #c9cec8;
-    margin-bottom: 20px;
-}
-
-figure {
-    width: 180px;
-    max-width: 100%;
-    margin: 0;
-    flex-shrink: 0;
-}
-
-figure img {
-    display: block;
-    width: 100%;
-    height: 230px;
-    object-fit: contain;
-    background-color: #f2f0ea;
-    border-radius: 4px;
-}
-
-figcaption {
-    font-size: 0.9rem;
-    color: #4a554e;
-    margin-top: 6px;
-}
-
-.details {
-    flex: 1;
-    min-width: 0;
 }
 
 h2 {
     margin: 0 0 4px;
-    font-size: 1.45rem;
     color: #233c35;
+    font-size: 1.45em;
 }
 
 h3 {
     margin: 0;
-    font-size: 1.1rem;
+    font-size: 1.1em;
+}
+
+.intro {
+    max-width: 650px;
+    margin: 0 0 28px;
+}
+
+.fragrance, .feature {
+    display: flex;
+    padding: 24px;
+    margin-bottom: 20px;
+    background-color: white;
+    border: 1px solid #c9cec8;
+}
+
+figure {
+    flex-basis: 20%;
+    margin: 0 24px 0 0;
+}
+
+.feature figure {
+    flex-basis: 26%;
+}
+
+.feature .details {
+    margin-right: 24px;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+}
+
+figcaption {
+    margin-top: 6px;
+    font-size: 0.9em;
+    color: #4a554e;
+}
+
+.details {
+    flex: 1;
 }
 
 .details p {
@@ -124,78 +120,29 @@ h3 {
 
 .details ul {
     padding-left: 22px;
-    margin: 12px 0 0;
 }
 
 .details li {
     margin-bottom: 4px;
 }
 
-.tip {
-    padding-left: 12px;
-    border-left: 3px solid #507263;
-}
-
-.bottom p {
-    margin-bottom: 0;
-}
-
-.top nav a {
-    text-decoration: none;
-    padding: 5px 0;
-    border-bottom: 2px solid transparent;
-}
-
-.top nav a:hover,
-.top nav a[aria-current="page"] {
-    border-bottom-color: #d7b878;
-}
-
-main {
-    padding-top: 32px;
-    padding-bottom: 32px;
-}
-
-.fragrance,
-.feature {
-    border-radius: 8px;
-    padding: 24px;
-}
-
-.feature {
-    display: flex;
-    align-items: center;
-    gap: 36px;
-    background-color: white;
-    border: 1px solid #c9cec8;
-}
-
-.feature figure {
-    width: 260px;
-}
-
-.feature img {
-    height: 320px;
+.details section {
+    margin-bottom: 20px;
 }
 
 .button {
-    display: inline-block;
-    padding: 9px 14px;
-    border-radius: 4px;
+    padding: 3px 8px;
     background-color: #285345;
     color: white;
 }
 
-.favorites {
-    align-items: flex-start;
+.tip {
+    padding: 10px 12px;
+    background-color: #eceee8;
 }
 
-.favorites section + section {
-    margin-top: 20px;
-}
-
-footer {
-    font-size: 0.9rem;
+.bottom p {
+    margin-bottom: 0;
 }
 
 @media only screen and (max-width: 650px) {
@@ -203,24 +150,24 @@ footer {
         padding: 16px;
     }
 
-    .top,
-    .feature,
-    .fragrance {
-        flex-direction: column;
-        align-items: flex-start;
+    .top, .feature, .fragrance {
+        display: block;
     }
 
     h1 {
-        font-size: 2rem;
+        font-size: 2em;
     }
 
-    .feature,
-    .fragrance {
-        gap: 16px;
+    .feature, .fragrance {
         padding: 16px;
     }
 
-    .feature img {
-        height: 260px;
+    figure, .feature .details {
+        margin: 0 0 16px;
+    }
+
+    figure img {
+        max-width: 220px;
+        width: 100%;
     }
 }

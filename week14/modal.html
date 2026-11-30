@@ -50,20 +50,14 @@
         <p><a class="button">Subscribe to Our Newsletter</a></p>
 
         <div id="mymodal">
-            <form>
-                    <h2>Subscribe to Our Newsletter</h2>
-                    <p>Get the latest news and updates from our bakery.</p>
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" required>
-                     <div id="closing">
-                    <button type="submit">Subscribe</button>
-                    <button type="button" onclick="closeModal()">Close</button>
+            <div id="closing"><a class="button" onclick="closeModal();">X</a></div>
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Enter your email address below to subscribe to our newsletter.</p>
+            <form></form>
+                <input type="email" name="email" placeholder="Enter your email address">
+                <input type="submit" value="Subscribe">
             </form>
-
-
-
         </div>
-
     </div>
 </body>
 </html>

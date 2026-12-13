@@ -1,0 +1,249 @@
+body {
+    margin: 0;
+    background-color: #f6f4ee;
+    color: #222a26;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+header, footer {
+    background-color: #233c35;
+    color: white;
+}
+
+.top, .bottom, main {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 20px 24px;
+}
+
+.top, nav {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.top {
+    justify-content: space-between;
+}
+
+.site-name {
+    margin: 0 20px 8px 0;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+a {
+    color: #285345;
+}
+
+nav a {
+    margin: 4px 20px 4px 0;
+    color: white;
+}
+
+nav .current {
+    font-weight: bold;
+    border-bottom: 2px solid #d7b878;
+}
+
+nav a:hover {
+    color: #f4dba6;
+}
+
+main {
+    padding: 32px 24px;
+}
+
+h1 {
+    margin: 0 0 16px;
+    font-family: Georgia, serif;
+    font-size: 2.6em;
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+h2 {
+    margin: 0 0 4px;
+    color: #233c35;
+    font-size: 1.45em;
+}
+
+h3 {
+    margin: 0;
+    font-size: 1.1em;
+}
+
+.intro {
+    max-width: 650px;
+    margin: 0 0 28px;
+}
+
+.fragrance, .feature {
+    display: flex;
+    padding: 24px;
+    margin-bottom: 20px;
+    background-color: white;
+    border: 1px solid #c9cec8;
+}
+
+figure {
+    flex-basis: 20%;
+    margin: 0 24px 0 0;
+}
+
+.feature figure {
+    flex-basis: 26%;
+}
+
+.feature .details {
+    margin-right: 24px;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+}
+
+figcaption {
+    margin-top: 6px;
+    font-size: 0.9em;
+    color: #4a554e;
+}
+
+.details {
+    flex: 1;
+}
+
+.details p {
+    margin: 8px 0;
+}
+
+.details ul {
+    padding-left: 22px;
+}
+
+.details li {
+    margin-bottom: 4px;
+}
+
+.details section {
+    margin-bottom: 20px;
+}
+
+.button {
+    padding: 3px 8px;
+    background-color: #285345;
+    color: white;
+}
+
+.tip {
+    padding: 10px 12px;
+    background-color: #eceee8;
+}
+
+.bottom p {
+    margin-bottom: 0;
+}
+
+@media only screen and (max-width: 650px) {
+    .top, .bottom, main {
+        padding: 16px;
+    }
+
+    .top, .feature, .fragrance {
+        display: block;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    .feature, .fragrance {
+        padding: 16px;
+    }
+
+    figure, .feature .details {
+        margin: 0 0 16px;
+    }
+
+    figure img {
+        max-width: 220px;
+        width: 100%;
+    }
+}
+
+/* Keyboard navigation */
+.skip-link {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 1;
+    padding: 8px 12px;
+    background-color: white;
+    color: #233c35;
+    transform: translateY(-200%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+a:focus-visible {
+    outline: 3px solid #285345;
+    outline-offset: 3px;
+}
+
+nav a:focus-visible {
+    outline-color: #f4dba6;
+}
+
+.button {
+    display: inline-block;
+    padding: 8px 12px;
+}
+
+/* CSS Grid keeps the home introduction and photo in two columns. */
+.home-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 270px);
+    gap: 24px;
+    align-items: start;
+}
+
+.home-feature figure,
+.home-feature .details {
+    margin: 0;
+}
+
+.quick-picks {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 0 28px;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.quick-picks caption {
+    padding-bottom: 6px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.quick-picks th,
+.quick-picks td {
+    padding: 8px 12px;
+    border: 1px solid #c9cec8;
+    text-align: left;
+}
+
+.quick-picks thead {
+    background-color: #233c35;
+    color: white;
+}
+
+@media (max-width: 650px) {
+    .home-feature {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+}
